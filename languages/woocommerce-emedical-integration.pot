@@ -1,0 +1,1821 @@
+# Copyright (C) 2026 WooCommerce eMedical Health Integration
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce eMedical Health Integration 1.1.14\n"
+"Report-Msgid-Bugs-To: https://example.com/support\n"
+"POT-Creation-Date: 2026-09-07 21:41+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Domain: woocommerce-emedical-integration\n"
+
+#: includes/class-gravity-forms.php:929
+msgid "(inactive — will not render)"
+msgstr ""
+
+#: includes/class-intake-fields.php:118
+msgid "A clear photo of a government-issued ID."
+msgstr ""
+
+#: templates/medical-intake.php:184
+msgid "A file has already been uploaded. Choosing a new file replaces it."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:215
+msgid "API base URL"
+msgstr ""
+
+#: includes/admin/class-admin.php:159
+msgid "API credentials are incomplete."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:221
+msgid "API password"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:220
+msgid "API username"
+msgstr ""
+
+#: includes/emails/email-classes.php:179
+msgid "Additional content"
+msgstr ""
+
+#: includes/class-intake-fields.php:127
+msgid "Additional documents"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:571
+msgid "Address"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:309
+msgid "After payment — customer completes intake from a secure link (recommended)"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:302
+msgid "All triggers pass through one idempotent service, so enabling several cannot create duplicate consultations."
+msgstr ""
+
+#: includes/class-intake-fields.php:85
+msgid "Allergies"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:425
+msgid "An approved consultation is not a fulfilled order. Do not map \"Approved by Prescriber\" to Completed unless your fulfilment process genuinely ends there."
+msgstr ""
+
+#: includes/class-order-service.php:290
+msgid "Another submission for this order is already in progress."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:315
+msgid "Applies only to transient failures such as timeouts, HTTP 429 and HTTP 5xx. Authentication and validation failures are never retried."
+msgstr ""
+
+#: includes/admin/class-admin.php:112
+msgid "Ask eMedical to cancel this visit? This cannot be undone from here."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:159
+msgid "Attempts"
+msgstr ""
+
+#: includes/admin/class-admin.php:242
+msgid "Authenticated account: %s"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:561
+msgid "Authorised prescriber"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:319
+msgid "Automatic cancellation"
+msgstr ""
+
+#: includes/emails/email-classes.php:166
+#: includes/emails/email-classes.php:174
+msgid "Available placeholders: {site_title}, {order_number}, {order_date}"
+msgstr ""
+
+#: includes/class-order-meta.php:79
+msgid "Awaiting medical intake"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:310
+msgid "Before checkout — customer must complete intake before paying"
+msgstr ""
+
+#: includes/class-gravity-forms.php:960
+msgid "Block all Gravity Forms notifications for this form."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:424
+msgid "By default an eMedical status only updates eMedical metadata and never changes the WooCommerce order status. Map a status only when you are certain you want that behaviour."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:257
+msgid "Calls GET /ping on the server. Save your credentials first. The API password is never displayed."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:317
+msgid "Cancel eMedical visit"
+msgstr ""
+
+#: includes/admin/class-admin.php:296
+msgid "Cancellation request accepted by eMedical."
+msgstr ""
+
+#: includes/class-order-meta.php:85
+msgid "Cancelled"
+msgstr ""
+
+#: includes/emails/email-classes.php:188
+msgid "Choose which format of email to send."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:572
+msgid "City"
+msgstr ""
+
+#: includes/admin/class-admin.php:250
+msgid "Clinic: %s"
+msgstr ""
+
+#: includes/class-intake.php:383
+#: includes/emails/email-classes.php:246
+msgid "Complete medical intake"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:256
+msgid "Complete."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:506
+msgid "Confirm the delivery appears in the table below with the status \"received\" or \"processed\". A signature failure is logged and never appears here."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:102
+msgid "Connection"
+msgstr ""
+
+#: includes/admin/class-admin.php:237
+msgid "Connection successful."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:252
+msgid "Connection test"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:336
+msgid "Consider stale after (hours)"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:148
+#: includes/class-privacy.php:129
+msgid "Consultation status"
+msgstr ""
+
+#: includes/admin/class-product-data.php:227
+msgid "Controlled substance"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:503
+msgid "Copy the signing secret eMedical displays. It is shown only once."
+msgstr ""
+
+#: includes/class-api-client.php:354
+msgid "Could not reach eMedical (%s)."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:382
+msgid "Credentials and medical content are removed from this record before it is stored."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:207
+msgid "Credentials are issued by the eMedical team. They are stored with autoloading disabled and are never sent to the browser."
+msgstr ""
+
+#: includes/class-intake-fields.php:97
+msgid "Current medications"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:224
+msgid "Customer / clinic name"
+msgstr ""
+
+#: includes/class-gravity-forms.php:365
+msgid "Customer completed the medical intake form (Gravity Forms)."
+msgstr ""
+
+#: includes/class-intake.php:463
+#: includes/class-intake.php:514
+msgid "Customer completed the medical intake form."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:576
+msgid "DEA (required for controlled substances)"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:108
+msgid "Data & privacy"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:607
+msgid "Data retention and privacy"
+msgstr ""
+
+#: includes/class-intake-fields.php:57
+msgid "Date of birth"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:246
+msgid "Debug logging"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:216
+msgid "Defaults to https://emedical.health/api/public. Override with the WC_EMED_API_BASE_URL constant for staging."
+msgstr ""
+
+#: includes/class-gravity-forms.php:968
+msgid "Delete the entry after transfer"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:614
+msgid "Delete uploads after transmission"
+msgstr ""
+
+#: includes/admin/class-product-data.php:219
+msgid "Directions exactly as written by the authorised prescriber. Required in External Prescription mode."
+msgstr ""
+
+#: includes/admin/class-product-data.php:301
+msgid "Disabled"
+msgstr ""
+
+#: includes/admin/class-product-data.php:208
+msgid "Dosage form"
+msgstr ""
+
+#: includes/admin/class-product-data.php:114
+#: includes/admin/class-product-data.php:308
+msgid "Drug name"
+msgstr ""
+
+#: includes/admin/class-product-data.php:166
+#: includes/admin/class-product-data.php:336
+msgid "Drug notes"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:312
+msgid "Either way, an order with incomplete intake is held as \"Awaiting medical intake\" and never sent as a partial consultation."
+msgstr ""
+
+#: includes/emails/email-classes.php:171
+msgid "Email heading"
+msgstr ""
+
+#: includes/emails/email-classes.php:186
+msgid "Email type"
+msgstr ""
+
+#: includes/admin/class-product-data.php:89
+msgid "Enable eMedical integration"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:211
+msgid "Enable integration"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:346
+msgid "Enable only the information your clinic actually needs. Disabled fields are never collected, stored or transmitted."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:335
+msgid "Enable reconciliation"
+msgstr ""
+
+#: includes/emails/email-classes.php:159
+msgid "Enable this notification"
+msgstr ""
+
+#: includes/emails/email-classes.php:157
+msgid "Enable/Disable"
+msgstr ""
+
+#: includes/admin/class-product-data.php:300
+#: includes/admin/class-settings-page.php:353
+msgid "Enabled"
+msgstr ""
+
+#: includes/class-intake-fields.php:94
+msgid "Enter \"None\" if this does not apply."
+msgstr ""
+
+#: includes/class-intake-fields.php:88
+msgid "Enter \"None\" if you have no known allergies."
+msgstr ""
+
+#: includes/admin/class-admin.php:113
+msgid "Enter the Visit ID shown in the eMedical portal for this order:"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:520
+msgid "Event"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:446
+msgid "External Prescription"
+msgstr ""
+
+#: includes/admin/class-product-data.php:194
+msgid "External Prescription mode"
+msgstr ""
+
+#: includes/class-validator.php:332
+msgid "External Prescription mode is missing authorised prescriber details: %s. These must be supplied by the clinic; the plugin will not generate them."
+msgstr ""
+
+#: includes/class-validator.php:275
+msgid "External Prescription mode requires a Sig for \"%s\"."
+msgstr ""
+
+#: includes/class-validator.php:286
+msgid "External Prescription mode requires a quantity for \"%s\"."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:235
+msgid "External Prescription mode requires authorised prescriber credentials on the Prescriber tab."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:233
+msgid "External Prescription — your clinic already holds a signed prescription"
+msgstr ""
+
+#: includes/class-order-meta.php:84
+msgid "Failed"
+msgstr ""
+
+#: includes/class-intake-fields.php:68
+msgid "Female"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:351
+msgid "Field"
+msgstr ""
+
+#: includes/class-gravity-forms.php:985
+msgid "Field mapping"
+msgstr ""
+
+#: includes/class-file-store.php:156
+msgid "Files must be %s MB or smaller."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:567
+msgid "First name"
+msgstr ""
+
+#: includes/admin/class-product-data.php:101
+msgid "Free text agreed with your clinic. Sent as VisitType. The first eligible item on an order supplies it."
+msgstr ""
+
+#: includes/class-intake-fields.php:121
+msgid "Full-body photo"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:500
+msgid "Go to Webhooks and choose Add Webhook."
+msgstr ""
+
+#: includes/emails/email-classes.php:356
+msgid "Good news — a prescriber has completed their review of your consultation."
+msgstr ""
+
+#: includes/class-gravity-forms.php:870
+#: includes/class-gravity-forms.php:875
+msgid "Gravity Forms"
+msgstr ""
+
+#: includes/class-gravity-forms.php:1014
+msgid "Gravity Forms field"
+msgstr ""
+
+#: includes/class-gravity-forms.php:891
+msgid "Gravity Forms intake"
+msgstr ""
+
+#: includes/class-gravity-forms.php:894
+msgid "Gravity Forms is not active on this site. Install and activate it to use a Gravity Form as the medical intake form; until then the plugin's built-in intake form is used."
+msgstr ""
+
+#: includes/class-gravity-forms.php:899
+msgid "Gravity Forms retains and surfaces submissions by design. Keep the two data-minimisation options below switched on unless you have a specific reason not to."
+msgstr ""
+
+#: includes/class-intake-fields.php:73
+msgid "Height"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:335
+msgid "Hourly sweep that refreshes only sent orders that have had no update for the period below."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:497
+msgid "How to register this webhook"
+msgstr ""
+
+#: includes/class-intake-fields.php:106
+msgid "I consent to the reviewing prescriber accessing my medication history."
+msgstr ""
+
+#: includes/class-gravity-forms.php:918
+msgid "If the form is missing or Gravity Forms is deactivated, the built-in form is used automatically."
+msgstr ""
+
+#: includes/class-intake-fields.php:100
+msgid "Include dose and frequency where known."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:262
+msgid "Incomplete."
+msgstr ""
+
+#: includes/admin/class-product-data.php:299
+#: includes/admin/class-product-data.php:350
+msgid "Inherit from parent"
+msgstr ""
+
+#: includes/class-gravity-forms.php:921
+msgid "Intake form"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:405
+msgid "Intake introduction"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:307
+msgid "Intake workflow"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:266
+msgid "Integration activity is written to the WooCommerce log source \"wc-emedical\"."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:230
+msgid "Integration mode"
+msgstr ""
+
+#: includes/class-privacy.php:125
+msgid "Integration status"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:621
+msgid "Keep signed prescription PDFs returned for Prescription Only visits in protected storage. Off by default."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:186
+msgid "Last error"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:569
+msgid "Last name"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:156
+msgid "Last sync"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:157
+msgid "Last webhook"
+msgstr ""
+
+#: includes/admin/class-product-data.php:289
+msgid "Leave a field blank to inherit the parent product value."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:221
+msgid "Leave blank to keep the stored password."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:326
+msgid "Link an existing Visit ID"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:449
+msgid "MOCT Consultation"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:232
+msgid "MOCT Consultation — an eMedical prescriber reviews the request"
+msgstr ""
+
+#: includes/class-intake-fields.php:67
+msgid "Male"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:414
+msgid "Maximum API payload size (MB)"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:315
+msgid "Maximum attempts"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:337
+msgid "Maximum orders per sweep"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:413
+msgid "Maximum upload size (MB)"
+msgstr ""
+
+#: includes/class-install.php:149
+msgid "Medical Information"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:283
+msgid "Medical answers are stored on the order and are never written to order notes or customer emails."
+msgstr ""
+
+#: includes/class-intake-fields.php:91
+msgid "Medical conditions"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:251
+#: includes/admin/class-settings-page.php:104
+msgid "Medical intake"
+msgstr ""
+
+#: includes/class-gravity-forms.php:1011
+msgid "Medical intake field"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:345
+msgid "Medical intake fields"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:396
+msgid "Medical intake page"
+msgstr ""
+
+#: includes/class-intake-fields.php:109
+msgid "Medical questionnaire"
+msgstr ""
+
+#: includes/class-intake-fields.php:103
+msgid "Medication history consent"
+msgstr ""
+
+#: includes/admin/class-product-data.php:107
+msgid "Medication mapping"
+msgstr ""
+
+#: includes/admin/class-product-data.php:143
+#: includes/admin/class-product-data.php:311
+msgid "Metric"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:568
+msgid "Middle name"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:270
+msgid "Missing:"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:146
+msgid "Mode"
+msgstr ""
+
+#: includes/class-gravity-forms.php:950
+msgid "Move files out of the Gravity Forms upload folder into this plugin's protected store."
+msgstr ""
+
+#: includes/class-gravity-forms.php:948
+msgid "Move uploads to protected storage"
+msgstr ""
+
+#: includes/admin/class-product-data.php:200
+msgid "NDC"
+msgstr ""
+
+#: includes/class-validator.php:315
+msgid "NPI"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:575
+msgid "NPI (10 digits)"
+msgstr ""
+
+#: includes/class-order-meta.php:86
+msgid "Needs reconciliation"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:321
+msgid "Never cancel automatically (recommended)"
+msgstr ""
+
+#: includes/admin/class-product-data.php:352
+#: includes/class-privacy.php:280
+msgid "No"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:447
+msgid "No change (recommended)"
+msgstr ""
+
+#: includes/class-validator.php:237
+msgid "No eMedical drug name is configured for \"%s\"."
+msgstr ""
+
+#: includes/class-webhook-signature.php:69
+msgid "No eMedical webhook signing secret is configured."
+msgstr ""
+
+#: includes/class-file-store.php:93
+msgid "No file was uploaded."
+msgstr ""
+
+#: includes/class-intake.php:284
+msgid "No medical information is required at this time."
+msgstr ""
+
+#: includes/class-gravity-forms.php:1004
+msgid "No medical intake fields are enabled. Enable some on the Medical intake tab first."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:332
+msgid "No visit was created — allow resend"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:514
+msgid "No webhook deliveries recorded yet."
+msgstr ""
+
+#: includes/admin/class-admin.php:163
+msgid "No webhook signing secret is configured, so status updates from eMedical will be rejected."
+msgstr ""
+
+#: includes/class-order-meta.php:78
+msgid "Not sent"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:859
+msgid "Not set"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:524
+msgid "Note"
+msgstr ""
+
+#: includes/class-gravity-forms.php:971
+msgid "Off by default because it also removes the Gravity Forms audit trail. Turning it on keeps medical answers in one place instead of two."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:635
+msgid "Off by default. When on, deleting the plugin removes its settings, its tables and its stored uploads. WooCommerce orders are never deleted."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:384
+msgid "One question per line. Sent to eMedical as the documented Q1/A1, Q2/A2 questionnaire object. Leave empty to hide the questionnaire."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:624
+msgid "Only delivery metadata is retained; payloads are never stored."
+msgstr ""
+
+#: includes/class-gravity-forms.php:1008
+msgid "Only enabled intake fields are listed. An unmapped field is simply not collected from this form."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:280
+msgid "Open the customer intake link"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:499
+msgid "Open the eMedical API Portal."
+msgstr ""
+
+#: includes/class-intake.php:292
+msgid "Open the medical information form using the secure link on your order confirmation or in your order email."
+msgstr ""
+
+#: includes/admin/class-product-data.php:177
+msgid "Optional internal reference for your own records. Not currently part of the documented eMedical request."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:410
+msgid "Optional text shown above the intake form."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:522
+#: includes/class-privacy.php:113
+msgid "Order"
+msgstr ""
+
+#: includes/class-gravity-forms.php:220
+#: includes/emails/email-classes.php:110
+#: includes/emails/email-classes.php:139
+#: templates/medical-intake.php:40
+msgid "Order %s"
+msgstr ""
+
+#: includes/admin/class-admin.php:307
+msgid "Order cleared for resending."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:117
+msgid "Order not available."
+msgstr ""
+
+#: includes/admin/class-admin.php:278
+#: includes/class-order-service.php:299
+#: includes/class-order-service.php:549
+#: includes/class-order-service.php:589
+#: includes/class-order-service.php:654
+#: includes/class-order-service.php:704
+msgid "Order not found."
+msgstr ""
+
+#: includes/admin/class-admin.php:286
+msgid "Order sent to eMedical."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:284
+msgid "Order status changes to Completed"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:285
+msgid "Order status changes to On hold (for gateways that treat it as paid)"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:283
+msgid "Order status changes to Processing"
+msgstr ""
+
+#: includes/admin/class-product-data.php:90
+msgid "Orders containing this product are sent to eMedical Health for clinical review."
+msgstr ""
+
+#: includes/class-intake-fields.php:69
+msgid "Other / prefer to self-describe"
+msgstr ""
+
+#: includes/emails/email-classes.php:308
+msgid "Our team will be in touch shortly. There is nothing you need to do right now."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:504
+msgid "Paste it into the Webhook signing secret field above and save."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:501
+msgid "Paste the HTTPS webhook URL shown above."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:144
+msgid "Patient ID"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:282
+msgid "Payment complete"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:150
+msgid "Pharmacy"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:570
+msgid "Phone"
+msgstr ""
+
+#: includes/class-intake-fields.php:114
+msgid "Photo ID"
+msgstr ""
+
+#: templates/medical-intake.php:98
+msgid "Please choose…"
+msgstr ""
+
+#: includes/class-intake.php:750
+msgid "Please complete your medical information before checking out."
+msgstr ""
+
+#: includes/class-intake.php:444
+msgid "Please complete: %s"
+msgstr ""
+
+#: includes/class-intake.php:568
+msgid "Please enter a valid date of birth."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:149
+#: includes/admin/class-settings-page.php:107
+msgid "Prescriber"
+msgstr ""
+
+#: includes/admin/class-product-data.php:185
+#: includes/admin/class-product-data.php:347
+msgid "Prescription only"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:151
+msgid "Prescription status"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:210
+msgid "Prescriptions"
+msgstr ""
+
+#: includes/admin/class-product-data.php:133
+#: includes/admin/class-product-data.php:310
+msgid "Quantity"
+msgstr ""
+
+#: includes/class-validator.php:263
+msgid "Quantity for \"%s\" must be a positive number no greater than 10000."
+msgstr ""
+
+#: includes/class-gravity-forms.php:1039
+msgid "Question %1$d: %2$s"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:379
+msgid "Questionnaire questions"
+msgstr ""
+
+#: includes/class-order-meta.php:80
+msgid "Queued"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:519
+msgid "Received"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:511
+msgid "Recent webhook deliveries"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:331
+msgid "Reconciliation"
+msgstr ""
+
+#: includes/admin/class-product-data.php:152
+#: includes/admin/class-product-data.php:312
+msgid "Refills"
+msgstr ""
+
+#: includes/class-validator.php:250
+msgid "Refills for \"%s\" must be a whole number between 0 and 99."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:311
+msgid "Refresh status"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:629
+msgid "Refuse WordPress personal-data erasure requests for eMedical records. Enable this where clinical or legal retention obligations apply."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:486
+msgid "Register this exact URL in the eMedical API Portal."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:597
+msgid "Relative path of the prescriber signature inside the protected upload directory (wp-content/uploads/wc-emed-secure). Place the file there manually so it is never publicly reachable."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:615
+msgid "Remove ID photos, body photos and attachments from this site once eMedical has accepted them. Recommended."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:634
+msgid "Remove all plugin data on uninstall"
+msgstr ""
+
+#: includes/class-gravity-forms.php:970
+msgid "Remove the Gravity Forms entry once its answers are stored on the order."
+msgstr ""
+
+#: includes/class-gravity-forms.php:917
+msgid "Replace the built-in intake form with the Gravity Form selected below."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:250
+msgid "Request timeout (seconds)"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:337
+msgid "Requests are spread out to stay well within the documented limit of 60 requests per minute."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:354
+#: includes/class-gravity-forms.php:1013
+msgid "Required"
+msgstr ""
+
+#: includes/class-validator.php:204
+msgid "Required medical information is missing: %s"
+msgstr ""
+
+#: includes/admin/class-product-data.php:117
+msgid "Required when the integration is enabled. Sent as Drug[].Name."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:620
+msgid "Retain signed prescriptions"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:628
+msgid "Retention lock"
+msgstr ""
+
+#: includes/admin/class-bulk-actions.php:113
+msgid "Retry eMedical sync"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:298
+msgid "Retry sync"
+msgstr ""
+
+#: includes/class-order-meta.php:83
+msgid "Retrying"
+msgstr ""
+
+#: includes/admin/class-admin.php:175
+msgid "Review settings"
+msgstr ""
+
+#: includes/class-gravity-forms.php:941
+msgid "Save after changing the form to load its fields into the mapping table below."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:152
+msgid "Script number"
+msgstr ""
+
+#: includes/class-file-store.php:185
+#: includes/class-file-store.php:194
+msgid "Secure storage is unavailable on this site."
+msgstr ""
+
+#: includes/class-gravity-forms.php:988
+msgid "Select a form and save to map its fields."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:211
+msgid "Send eligible paid orders to eMedical Health."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:359
+msgid "Send even though this order is not paid"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:241
+msgid "Send the patient first name as \"Test\", as eMedical documents for non-production submissions."
+msgstr ""
+
+#: includes/admin/class-admin.php:111
+msgid "Send this order to eMedical now?"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:299
+msgid "Send to eMedical"
+msgstr ""
+
+#: includes/class-order-meta.php:81
+msgid "Sending"
+msgstr ""
+
+#: includes/admin/class-product-data.php:186
+msgid "Sends PrescriptionOnly = true, so eMedical returns a signed prescription instead of dispensing."
+msgstr ""
+
+#: includes/class-order-meta.php:82
+msgid "Sent"
+msgstr ""
+
+#: includes/emails/email-classes.php:211
+msgid "Sent when a paid order cannot be reviewed until the customer completes their medical intake."
+msgstr ""
+
+#: includes/emails/email-classes.php:376
+msgid "Sent when the dispensing pharmacy provides a tracking number."
+msgstr ""
+
+#: includes/emails/email-classes.php:327
+msgid "Sent when the prescriber approves the consultation."
+msgstr ""
+
+#: includes/emails/email-classes.php:278
+msgid "Sent when the reviewing prescriber needs more information before deciding."
+msgstr ""
+
+#: includes/admin/class-admin.php:189
+msgid "Settings"
+msgstr ""
+
+#: includes/class-intake-fields.php:63
+msgid "Sex"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:155
+msgid "Ship date"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:153
+msgid "Shipping status"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:492
+msgid "Shown once by eMedical when the webhook is created. Leave blank to keep the stored secret. Can also be set with the WC_EMED_WEBHOOK_SECRET constant."
+msgstr ""
+
+#: includes/admin/class-product-data.php:216
+msgid "Sig"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:595
+msgid "Signature image"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:573
+msgid "State"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:523
+msgid "Status"
+msgstr ""
+
+#: includes/class-status-sync.php:489
+msgid "Status mapped from eMedical status: %s."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:105
+#: includes/admin/class-settings-page.php:423
+msgid "Status mapping"
+msgstr ""
+
+#: includes/admin/class-admin.php:291
+msgid "Status refreshed from eMedical."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:462
+msgid "Statuses eMedical adds in future are handled safely: an unmapped status updates metadata only."
+msgstr ""
+
+#: includes/admin/class-product-data.php:125
+#: includes/admin/class-product-data.php:309
+msgid "Strength"
+msgstr ""
+
+#: includes/class-gravity-forms.php:951
+msgid "Strongly recommended. Gravity Forms uploads live under wp-content/uploads/gravity_forms, which is protected by path obscurity rather than by a deny rule. Photo ID and clinical images should not rest there."
+msgstr ""
+
+#: includes/class-gravity-forms.php:961
+msgid "Strongly recommended. The default admin notification sends {all_fields}, which would email the patient's conditions, medications and allergies in plaintext."
+msgstr ""
+
+#: includes/emails/email-classes.php:163
+msgid "Subject"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:291
+msgid "Submission triggers"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:276
+msgid "Submission workflow"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:277
+msgid "Submissions always run in the background through Action Scheduler. Checkout never waits for eMedical."
+msgstr ""
+
+#: templates/medical-intake.php:214
+msgid "Submit medical information"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:502
+msgid "Subscribe to the events you need: moct.visit.created, moct.visit.status_changed, moct.script.status_changed, moct.script.tracking_added, and — if you use Prescription Only — moct.prescription.signed, moct.prescription.held and moct.prescription.released."
+msgstr ""
+
+#: includes/class-gravity-forms.php:958
+msgid "Suppress form notifications"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:255
+msgid "Test eMedical Connection"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:240
+msgid "Test mode"
+msgstr ""
+
+#: includes/admin/class-admin.php:108
+msgid "Testing…"
+msgstr ""
+
+#: includes/emails/email-classes.php:181
+msgid "Text appended to the end of the email. Do not include medical information here."
+msgstr ""
+
+#: includes/emails/email-classes.php:258
+msgid "Thank you for your order. Before a prescriber can review it, we need you to complete a short medical information form."
+msgstr ""
+
+#: includes/class-intake.php:479
+msgid "Thank you. Your medical information has been submitted for review."
+msgstr ""
+
+#: includes/class-order-service.php:660
+msgid "That Visit ID is not in a valid format."
+msgstr ""
+
+#: includes/class-file-store.php:167
+msgid "That file type is not accepted. Please upload a JPG, PNG or PDF."
+msgstr ""
+
+#: includes/class-intake.php:232
+msgid "That medical information link belongs to a different account."
+msgstr ""
+
+#: includes/class-intake.php:223
+msgid "That medical information link is not valid or has expired."
+msgstr ""
+
+#: includes/class-intake.php:213
+msgid "That medical information link is not valid."
+msgstr ""
+
+#: includes/class-validator.php:145
+msgid "The billing email address is not valid."
+msgstr ""
+
+#: includes/emails/email-classes.php:307
+msgid "The clinician reviewing your order needs some additional information before they can continue."
+msgstr ""
+
+#: includes/class-validator.php:213
+msgid "The date of birth is not a valid past date."
+msgstr ""
+
+#: includes/admin/class-product-data.php:135
+msgid "The dispensed quantity for one purchase of this product. Not the WooCommerce cart quantity."
+msgstr ""
+
+#: includes/class-validator.php:80
+msgid "The eMedical integration is disabled or missing credentials."
+msgstr ""
+
+#: includes/class-file-store.php:178
+msgid "The file contents do not match its file extension."
+msgstr ""
+
+#: includes/class-file-store.php:124
+msgid "The file could not be read."
+msgstr ""
+
+#: includes/class-file-store.php:207
+msgid "The file could not be saved."
+msgstr ""
+
+#: includes/class-file-store.php:97
+msgid "The file could not be uploaded. Please try again."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:343
+msgid "The last submission timed out after it was transmitted, so a consultation may already exist. Check the eMedical portal before resending."
+msgstr ""
+
+#: includes/class-validator.php:165
+msgid "The order has no billing or shipping postcode."
+msgstr ""
+
+#: includes/class-validator.php:155
+msgid "The order has no billing or shipping street address."
+msgstr ""
+
+#: includes/class-validator.php:95
+msgid "The order has not been paid."
+msgstr ""
+
+#: includes/class-validator.php:139
+msgid "The order is missing a billing last name."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:400
+msgid "The page containing the %s shortcode. One was created automatically on activation."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:225
+msgid "The plugin Base64-encodes this into the required Customer header. Enter the plain name, not the encoded value."
+msgstr ""
+
+#: includes/class-validator.php:339
+msgid "The prescriber NPI must be exactly 10 digits."
+msgstr ""
+
+#: includes/admin/class-admin.php:110
+msgid "The request could not be completed. Please try again."
+msgstr ""
+
+#: includes/class-api-client.php:234
+msgid "The request payload could not be encoded as JSON."
+msgstr ""
+
+#: includes/class-api-client.php:246
+msgid "The request payload is %1$s MB, which exceeds the configured %2$s MB limit. Reduce attachment sizes."
+msgstr ""
+
+#: includes/class-api-client.php:339
+msgid "The request to eMedical timed out (%s)."
+msgstr ""
+
+#: includes/emails/email-classes.php:297
+msgid "The reviewing prescriber needs more information"
+msgstr ""
+
+#: includes/class-gravity-forms.php:995
+msgid "The selected form no longer exists."
+msgstr ""
+
+#: includes/class-file-store.php:87
+msgid "The upload could not be read."
+msgstr ""
+
+#: includes/class-file-store.php:103
+msgid "The upload could not be verified."
+msgstr ""
+
+#: includes/class-file-store.php:148
+msgid "The uploaded file is empty."
+msgstr ""
+
+#: includes/class-webhook-signature.php:96
+msgid "The webhook signature did not match."
+msgstr ""
+
+#: includes/class-webhook-signature.php:78
+msgid "The webhook signature header is missing or malformed."
+msgstr ""
+
+#: includes/class-webhook-signature.php:87
+msgid "The webhook timestamp is outside the accepted five-minute window."
+msgstr ""
+
+#: includes/admin/class-product-data.php:108
+msgid "These values are sent exactly as entered. The plugin never infers a dose, quantity or strength from the product name, price or the quantity ordered."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:483
+msgid "This URL is not HTTPS. eMedical only delivers to HTTPS endpoints."
+msgstr ""
+
+#: includes/class-privacy.php:231
+msgid "This information is stored with your order and, where documents are uploaded, in a protected area of this site. Uploaded documents are deleted once they have been transmitted, unless retention has been enabled. We retain the resulting consultation and prescription identifiers for as long as required for clinical and legal record-keeping."
+msgstr ""
+
+#: includes/class-gravity-forms.php:327
+msgid "This is required before your consultation can be reviewed (%s)."
+msgstr ""
+
+#: includes/class-order-service.php:305
+#: includes/class-order-service.php:664
+#: includes/class-order-service.php:708
+msgid "This order already has an eMedical Visit ID."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:131
+msgid "This order contains no eMedical-enabled products."
+msgstr ""
+
+#: includes/class-validator.php:99
+msgid "This order does not contain any eMedical-enabled products."
+msgstr ""
+
+#: includes/class-validator.php:88
+msgid "This order has already been sent to eMedical (Visit ID %s)."
+msgstr ""
+
+#: includes/class-order-service.php:595
+msgid "This order has no eMedical Visit ID to cancel."
+msgstr ""
+
+#: includes/class-order-service.php:555
+msgid "This order has no eMedical Visit ID yet."
+msgstr ""
+
+#: includes/class-order-service.php:312
+msgid "This order needs manual reconciliation before it can be sent again."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:608
+msgid "This plugin minimises how much medical data is stored, but it does not make a site HIPAA compliant. Hosting, encryption, access control, backups and business associate agreements remain your responsibility."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:954
+msgid "This value is set by a constant in wp-config.php and cannot be edited here."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:225
+msgid "Tracking %s"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:154
+msgid "Tracking number"
+msgstr ""
+
+#: includes/emails/email-classes.php:412
+msgid "Tracking number: %s"
+msgstr ""
+
+#: includes/admin/class-admin.php:311
+msgid "Unknown action."
+msgstr ""
+
+#: includes/class-privacy.php:287
+msgid "Uploaded document: %s"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:640
+msgid "Uploaded documents are stored outside the media library in wp-content/uploads/wc-emed-secure with directory guards. Confirm your web server honours them — see the plugin README for how to test."
+msgstr ""
+
+#: includes/class-gravity-forms.php:915
+msgid "Use Gravity Forms"
+msgstr ""
+
+#: includes/class-gravity-forms.php:898
+msgid "Use a Gravity Form as the medical intake form. It is rendered on the same secure, token-protected intake page, and its answers are written into the order exactly as the built-in form's are."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:505
+msgid "Use the portal's test webhook feature to send a delivery."
+msgstr ""
+
+#: includes/emails/email-classes.php:259
+msgid "Use the secure link below. It is unique to your order — please do not share it."
+msgstr ""
+
+#: includes/class-intake-fields.php:60
+msgid "Used by the prescriber to confirm identity and eligibility."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:562
+msgid "Used only in External Prescription mode, where your clinic already holds a signed prescription. These values must come from your authorised prescriber. The plugin will never generate an NPI, DEA number or signature."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:380
+msgid "View last safe API result"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:268
+msgid "View logs"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:145
+#: includes/admin/class-settings-page.php:521
+msgid "Visit ID"
+msgstr ""
+
+#: includes/admin/class-admin.php:302
+msgid "Visit linked to this order."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:147
+#: includes/admin/class-product-data.php:98
+#: includes/admin/class-product-data.php:307
+msgid "Visit type"
+msgstr ""
+
+#: includes/emails/email-classes.php:230
+msgid "We need a little more information"
+msgstr ""
+
+#: includes/class-intake.php:381
+msgid "We need some medical information before a prescriber can review your order."
+msgstr ""
+
+#: includes/emails/email-classes.php:357
+msgid "We will let you know as soon as your order ships."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:476
+msgid "Webhook URL"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:554
+msgid "Webhook payloads are never stored. Only the delivery metadata shown here is retained."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:624
+msgid "Webhook record retention (days)"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:491
+msgid "Webhook signing secret"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:106
+#: includes/admin/class-settings-page.php:469
+msgid "Webhooks"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:332
+msgid "Webhooks are the primary update mechanism. Reconciliation is an optional safety net for missed deliveries and is off by default."
+msgstr ""
+
+#: includes/class-intake-fields.php:79
+msgid "Weight"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:322
+msgid "When the WooCommerce order is cancelled"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:323
+msgid "When the WooCommerce order is refunded"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:324
+msgid "When the order is cancelled or refunded"
+msgstr ""
+
+#: includes/class-privacy.php:230
+msgid "When you order a treatment that requires a clinical review, we collect the medical information shown on our medical intake form and transmit it to our telehealth partner, eMedical Health, so that a licensed prescriber can review your request. This may include your date of birth, sex, height, weight, allergies, medical conditions, current medications, questionnaire answers and, where required, identity or clinical photographs."
+msgstr ""
+
+#: includes/class-privacy.php:233
+msgid "WooCommerce eMedical Health Integration"
+msgstr ""
+
+#: woocommerce-emedical-integration.php:98
+msgid "WooCommerce eMedical Health Integration requires WooCommerce to be installed and active. The integration is idle until WooCommerce is available."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:432
+msgid "WooCommerce order status"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:103
+msgid "Workflow"
+msgstr ""
+
+#: includes/admin/class-admin.php:109
+msgid "Working…"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:247
+msgid "Write verbose entries to the wc-emedical log. Secrets and medical data are redacted even in debug mode."
+msgstr ""
+
+#: includes/admin/class-product-data.php:351
+#: includes/class-gravity-forms.php:1070
+#: includes/class-privacy.php:280
+msgid "Yes"
+msgstr ""
+
+#: includes/admin/class-admin.php:334
+msgid "You do not have permission to do that."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:122
+msgid "You do not have permission to view this panel."
+msgstr ""
+
+#: includes/emails/email-classes.php:346
+msgid "Your consultation has been reviewed"
+msgstr ""
+
+#: includes/class-intake.php:470
+msgid "Your information was saved, but these are still required: %s"
+msgstr ""
+
+#: includes/class-intake.php:373
+msgid "Your medical information has been submitted for review."
+msgstr ""
+
+#: includes/class-intake.php:299
+msgid "Your medical information has been submitted. You can update it below if anything has changed."
+msgstr ""
+
+#: includes/class-gravity-forms.php:232
+#: templates/medical-intake.php:209
+msgid "Your medical information is transmitted securely to the reviewing clinic and is not shown in your order confirmation or emails."
+msgstr ""
+
+#: includes/emails/email-classes.php:404
+msgid "Your order has been dispatched by the dispensing pharmacy."
+msgstr ""
+
+#: includes/emails/email-classes.php:395
+msgid "Your order is on its way"
+msgstr ""
+
+#: includes/class-intake.php:402
+msgid "Your session expired. Please try again."
+msgstr ""
+
+#: includes/admin/class-admin.php:340
+msgid "Your session expired. Reload the page and try again."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:574
+#: includes/class-validator.php:314
+msgid "ZIP"
+msgstr ""
+
+#: includes/emails/email-classes.php:223
+msgid "[{site_title}]: Medical information needed for order {order_number}"
+msgstr ""
+
+#: includes/emails/email-classes.php:290
+msgid "[{site_title}]: More information needed for order {order_number}"
+msgstr ""
+
+#: includes/emails/email-classes.php:388
+msgid "[{site_title}]: Order {order_number} has shipped"
+msgstr ""
+
+#: includes/emails/email-classes.php:339
+msgid "[{site_title}]: Your consultation for order {order_number} has been reviewed"
+msgstr ""
+
+#: includes/class-validator.php:311
+msgid "address"
+msgstr ""
+
+#: includes/class-validator.php:312
+msgid "city"
+msgstr ""
+
+#: includes/class-intake-fields.php:82
+msgid "e.g. 190 lbs"
+msgstr ""
+
+#: includes/class-intake-fields.php:76
+msgid "e.g. 74 inches or 6'2\""
+msgstr ""
+
+#: includes/admin/class-product-data.php:115
+msgid "e.g. Semaglutide 2.5mg/mL"
+msgstr ""
+
+#: includes/admin/class-product-data.php:99
+msgid "e.g. Weightloss"
+msgstr ""
+
+#: includes/admin/class-product-data.php:144
+msgid "e.g. mL"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:397
+#: includes/admin/class-product-data.php:61
+#: includes/admin/class-settings-page.php:90
+msgid "eMedical"
+msgstr ""
+
+#: includes/class-api-client.php:206
+msgid "eMedical API credentials are not configured."
+msgstr ""
+
+#: includes/admin/class-order-ui.php:99
+msgid "eMedical Health"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:206
+msgid "eMedical Health connection"
+msgstr ""
+
+#: includes/class-order-service.php:374
+msgid "eMedical accepted the request but did not return a Visit ID."
+msgstr ""
+
+#: includes/class-status-sync.php:193
+msgid "eMedical confirmed the consultation was registered."
+msgstr ""
+
+#: includes/class-status-sync.php:165
+msgid "eMedical consultation status changed: %1$s → %2$s"
+msgstr ""
+
+#: includes/class-status-sync.php:308
+msgid "eMedical consultation status: %s"
+msgstr ""
+
+#: includes/class-order-service.php:402
+msgid "eMedical consultation submitted successfully. Visit ID: %s"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:414
+msgid "eMedical does not publish a request size limit, so the plugin enforces its own rather than guessing."
+msgstr ""
+
+#: includes/admin/class-product-data.php:175
+msgid "eMedical drug reference"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:352
+#: includes/class-gravity-forms.php:1012
+msgid "eMedical field"
+msgstr ""
+
+#: includes/admin/class-product-data.php:296
+#: includes/class-privacy.php:151
+msgid "eMedical integration"
+msgstr ""
+
+#: includes/class-privacy.php:76
+#: includes/class-privacy.php:91
+msgid "eMedical integration data"
+msgstr ""
+
+#: includes/class-privacy.php:181
+msgid "eMedical integration records were retained because the retention lock is enabled in WooCommerce → eMedical → Data. Disable it only if you are certain no legal or clinical retention obligation applies."
+msgstr ""
+
+#: includes/admin/class-admin.php:172
+msgid "eMedical integration:"
+msgstr ""
+
+#: includes/admin/class-order-ui.php:158
+msgid "eMedical last modified"
+msgstr ""
+
+#: includes/admin/class-product-data.php:288
+msgid "eMedical overrides"
+msgstr ""
+
+#: includes/class-privacy.php:117
+msgid "eMedical patient ID"
+msgstr ""
+
+#: includes/class-privacy.php:211
+msgid "eMedical patient and visit identifiers were retained so the dispensing clinic can reconcile its own records. Medical intake answers and uploaded documents were removed."
+msgstr ""
+
+#: includes/class-status-sync.php:189
+msgid "eMedical prescription hold released."
+msgstr ""
+
+#: includes/class-status-sync.php:184
+msgid "eMedical prescription placed on hold by a clinical review rule."
+msgstr ""
+
+#: includes/class-status-sync.php:179
+msgid "eMedical prescription signed and available."
+msgstr ""
+
+#: includes/class-api-client.php:408
+msgid "eMedical rate limit reached (429)."
+msgstr ""
+
+#: includes/admin/class-admin.php:226
+msgid "eMedical received no usable Authorization header (401). Check that the API username and password are both saved."
+msgstr ""
+
+#: includes/class-order-service.php:608
+msgid "eMedical refused the cancellation request. The consultation or prescription may already be approved, shipped or picked up."
+msgstr ""
+
+#: includes/class-api-client.php:403
+msgid "eMedical refused the operation (403). This can mean invalid credentials, a customer mismatch, or an action that is not permitted for the current visit status."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:326
+msgid "eMedical refuses to cancel visits that are already approved, shipped or picked up. Those refusals are recorded on the order for staff to follow up manually."
+msgstr ""
+
+#: includes/class-api-client.php:398
+msgid "eMedical rejected the credentials (401). Check the API username, password and clinic name."
+msgstr ""
+
+#: includes/admin/class-admin.php:222
+msgid "eMedical rejected these credentials (403). It returns the same response for a wrong API username, a wrong password, a Customer / clinic name it does not recognise, or an account that is not enabled for the public API — so any of those could be the cause. Confirm all three values with eMedical, and that public API access is active for this user. Note that the API username and password are issued by eMedical for API use and are not necessarily your eMedical website login. Enter the clinic name in plain text — the plugin Base64-encodes it for you."
+msgstr ""
+
+#: includes/admin/class-product-data.php:228
+msgid "eMedical requires a prescriber DEA number and a patient photo ID for controlled substances."
+msgstr ""
+
+#: includes/class-api-client.php:424
+msgid "eMedical returned HTTP %d."
+msgstr ""
+
+#: includes/class-api-client.php:416
+msgid "eMedical returned a server error."
+msgstr ""
+
+#: includes/class-api-client.php:299
+msgid "eMedical returned a success status with a body that is not valid JSON."
+msgstr ""
+
+#: includes/admin/class-admin.php:258
+msgid "eMedical server time: %s"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:431
+msgid "eMedical status"
+msgstr ""
+
+#: includes/class-order-service.php:494
+msgid "eMedical submission failed (%s). See the eMedical integration panel for details."
+msgstr ""
+
+#: includes/class-order-service.php:457
+msgid "eMedical submission timed out after the request was sent. The consultation may or may not exist. Automatic retries are stopped to avoid creating a duplicate — reconcile this order from the eMedical panel."
+msgstr ""
+
+#: includes/class-status-sync.php:175
+msgid "eMedical tracking number received."
+msgstr ""
+
+#: includes/class-privacy.php:121
+msgid "eMedical visit ID"
+msgstr ""
+
+#: includes/class-order-service.php:621
+msgid "eMedical visit cancelled. Visit ID: %s"
+msgstr ""
+
+#: includes/class-order-service.php:681
+msgid "eMedical visit linked manually by an administrator. Visit ID: %s"
+msgstr ""
+
+#: includes/admin/class-bulk-actions.php:208
+msgid "eMedical: %1$d order(s) queued for submission, %2$d skipped because they were already sent, unpaid, or contain no eMedical products."
+msgstr ""
+
+#: includes/class-order-service.php:712
+msgid "eMedical: an administrator confirmed no consultation was created. The order can be sent again."
+msgstr ""
+
+#: includes/class-order-service.php:250
+msgid "eMedical: awaiting medical intake. The consultation will be submitted once the customer completes their medical information."
+msgstr ""
+
+#: includes/emails/email-classes.php:326
+msgid "eMedical: consultation approved"
+msgstr ""
+
+#: includes/emails/email-classes.php:277
+msgid "eMedical: consultation requires clarification"
+msgstr ""
+
+#: includes/emails/email-classes.php:210
+msgid "eMedical: medical information required"
+msgstr ""
+
+#: includes/emails/email-classes.php:375
+msgid "eMedical: prescription shipped"
+msgstr ""
+
+#: includes/class-validator.php:308
+msgid "first name"
+msgstr ""
+
+#: includes/class-validator.php:309
+msgid "last name"
+msgstr ""
+
+#: includes/class-validator.php:310
+msgid "phone"
+msgstr ""
+
+#: templates/medical-intake.php:66
+#: templates/medical-intake.php:138
+msgid "required"
+msgstr ""
+
+#: includes/class-validator.php:316
+msgid "signature image"
+msgstr ""
+
+#: includes/class-validator.php:313
+msgid "state"
+msgstr ""
+
+#: includes/class-status-sync.php:166
+msgid "unknown"
+msgstr ""
+
+#: includes/class-gravity-forms.php:1074
+msgid "— Not collected —"
+msgstr ""
+
+#: includes/class-gravity-forms.php:923
+msgid "— Select a form —"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:388
+msgid "— Select a page —"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:859
+msgid "•••••••• (saved)"
+msgstr ""

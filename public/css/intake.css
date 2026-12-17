@@ -1,0 +1,122 @@
+/* WooCommerce eMedical Health Integration — customer-facing intake form. */
+
+.wc-emed-intake {
+	max-width: 40em;
+	margin: 0 auto;
+}
+
+.wc-emed-intake__intro {
+	margin-bottom: 1.5em;
+}
+
+.wc-emed-intake__order {
+	font-weight: 600;
+	margin-bottom: 1em;
+}
+
+.wc-emed-field {
+	margin-bottom: 1.5em;
+}
+
+.wc-emed-field__label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 0.35em;
+}
+
+.wc-emed-field__description,
+.wc-emed-field__uploaded {
+	margin: 0 0 0.5em;
+	font-size: 0.9em;
+	opacity: 0.8;
+}
+
+.wc-emed-field input[type="text"],
+.wc-emed-field input[type="date"],
+.wc-emed-field select,
+.wc-emed-field textarea {
+	width: 100%;
+	box-sizing: border-box;
+	padding: 0.6em;
+}
+
+.wc-emed-field--consent .wc-emed-field__consent {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.6em;
+	font-weight: 400;
+}
+
+.wc-emed-field--consent input[type="checkbox"] {
+	margin-top: 0.25em;
+	flex: 0 0 auto;
+}
+
+.wc-emed-question {
+	margin-bottom: 1em;
+}
+
+.wc-emed-question label {
+	display: block;
+	margin-bottom: 0.3em;
+}
+
+.wc-emed-intake__privacy {
+	font-size: 0.9em;
+	opacity: 0.8;
+}
+
+.wc-emed-notice {
+	padding: 0.9em 1.1em;
+	margin-bottom: 1.25em;
+	border-left: 4px solid #666;
+	background: rgba(0, 0, 0, 0.04);
+}
+
+.wc-emed-notice--error {
+	border-left-color: #b32d2e;
+}
+
+.wc-emed-notice--success {
+	border-left-color: #157347;
+}
+
+.wc-emed-notice--info {
+	border-left-color: #2271b1;
+}
+
+.wc-emed-order-notice {
+	padding: 1em 1.2em;
+	margin: 1.5em 0;
+	border: 1px solid rgba(0, 0, 0, 0.12);
+	border-left: 4px solid #2271b1;
+}
+
+.wc-emed-order-notice--done {
+	border-left-color: #157347;
+}
+
+.wc-emed-field .required {
+	color: #b32d2e;
+	border: 0;
+	text-decoration: none;
+}
+
+/* Private pre-order Gravity Forms modal. */
+.wc-emed-preorder-launch { display: inline-flex; align-items: center; justify-content: center; margin: 12px 0 0; padding: 13px 20px; border: 0; border-radius: 999px; background: linear-gradient(135deg, #173b35, #0f6a57); box-shadow: 0 10px 24px rgba(15, 106, 87, .24); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.wc-emed-preorder-modal { position: fixed; inset: 0; z-index: 100000; display: grid; place-items: center; padding: 18px; }
+.wc-emed-preorder-modal[hidden] { display: none; }
+.wc-emed-preorder-modal__backdrop { position: absolute; inset: 0; border: 0; background: rgba(9, 24, 21, .66); backdrop-filter: blur(5px); cursor: default; }
+.wc-emed-preorder-modal__dialog { position: relative; width: min(100%, 760px); max-height: min(860px, calc(100vh - 36px)); overflow: auto; padding: clamp(24px, 5vw, 46px); border-radius: 28px; background: #fbfdfb; box-shadow: 0 28px 90px rgba(0, 0, 0, .34); }
+.wc-emed-preorder-modal__eyebrow { margin-bottom: 8px; color: #0f6a57; font-size: .75rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.wc-emed-preorder-modal h2 { margin: 0; padding-right: 44px; color: #173b35; font-size: clamp(1.5rem, 3vw, 2.3rem); line-height: 1.15; }
+.wc-emed-preorder-modal__copy, .wc-emed-preorder-modal__privacy { color: #52635e; }
+.wc-emed-preorder-modal__copy { margin: 12px 0 28px; }
+.wc-emed-preorder-modal__privacy { margin: 24px 0 0; font-size: .86rem; }
+.wc-emed-preorder-modal__close { position: absolute; top: 18px; right: 18px; width: 40px; height: 40px; border: 1px solid #d8e0dc; border-radius: 50%; background: #fff; color: #173b35; font-size: 1.75rem; line-height: 1; cursor: pointer; }
+.wc-emed-preorder-modal .gform_wrapper { margin: 0; }
+.wc-emed-preorder-modal input:not([type="checkbox"]):not([type="radio"]), .wc-emed-preorder-modal select, .wc-emed-preorder-modal textarea { border-radius: 12px; }
+.wc-emed-preorder-result { padding: 28px; border-radius: 18px; background: #eaf7f1; color: #173b35; text-align: center; }
+.wc-emed-preorder-result--error { background: #fff1f0; color: #8e241d; }
+body.wc-emed-modal-open { overflow: hidden; }
+@media (max-width: 600px) { .wc-emed-preorder-modal { padding: 0; align-items: end; } .wc-emed-preorder-modal__dialog { max-height: 92vh; border-radius: 24px 24px 0 0; } }

@@ -1,0 +1,167 @@
+/* WooCommerce eMedical Health Integration — admin styles. */
+
+.wc-emed-panel__table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 0 0 12px;
+}
+
+.wc-emed-panel__table th,
+.wc-emed-panel__table td {
+	text-align: left;
+	vertical-align: top;
+	padding: 3px 0;
+	font-weight: 400;
+	word-break: break-word;
+}
+
+.wc-emed-panel__table th {
+	width: 45%;
+	color: #50575e;
+	padding-right: 8px;
+}
+
+.wc-emed-panel h4 {
+	margin: 14px 0 4px;
+}
+
+.wc-emed-scripts {
+	margin: 0 0 10px;
+	padding-left: 18px;
+	list-style: disc;
+}
+
+.wc-emed-state {
+	margin: 0 0 10px;
+	padding: 6px 8px;
+	border-left: 4px solid #787c82;
+	background: #f6f7f7;
+}
+
+.wc-emed-state--sent {
+	border-left-color: #00a32a;
+}
+
+.wc-emed-state--failed,
+.wc-emed-state--needs_reconciliation {
+	border-left-color: #d63638;
+}
+
+.wc-emed-state--retrying,
+.wc-emed-state--queued,
+.wc-emed-state--sending,
+.wc-emed-state--awaiting_intake {
+	border-left-color: #dba617;
+}
+
+.wc-emed-state--cancelled {
+	border-left-color: #8c8f94;
+}
+
+.wc-emed-panel__error {
+	padding: 6px 8px;
+	background: #fcf0f1;
+	border-left: 4px solid #d63638;
+	word-break: break-word;
+}
+
+.wc-emed-panel__warning {
+	padding: 6px 8px;
+	background: #fcf9e8;
+	border-left: 4px solid #dba617;
+}
+
+.wc-emed-panel__actions {
+	margin-top: 12px;
+}
+
+.wc-emed-panel__actions .button {
+	margin: 0 4px 4px 0;
+}
+
+.wc-emed-panel__result pre {
+	max-height: 240px;
+	overflow: auto;
+	background: #f6f7f7;
+	padding: 8px;
+	font-size: 11px;
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.wc-emed-panel__status {
+	margin-top: 8px;
+	font-weight: 600;
+}
+
+.wc-emed-panel__status.is-error {
+	color: #d63638;
+}
+
+.wc-emed-panel__status.is-success {
+	color: #00733c;
+}
+
+.wc-emed-badge {
+	display: inline-block;
+	padding: 1px 8px;
+	border-radius: 10px;
+	font-size: 11px;
+	line-height: 1.8;
+	background: #f0f0f1;
+	color: #2c3338;
+}
+
+.wc-emed-badge--sent {
+	background: #edfaef;
+	color: #00733c;
+}
+
+.wc-emed-badge--failed,
+.wc-emed-badge--needs_reconciliation {
+	background: #fcf0f1;
+	color: #b32d2e;
+}
+
+.wc-emed-badge--awaiting_intake,
+.wc-emed-badge--retrying,
+.wc-emed-badge--queued,
+.wc-emed-badge--sending {
+	background: #fcf9e8;
+	color: #8a6d1a;
+}
+
+.wc-emed-test-result {
+	margin-left: 10px;
+	font-weight: 600;
+}
+
+.wc-emed-test-result.is-error {
+	color: #d63638;
+}
+
+.wc-emed-test-result.is-success {
+	color: #00733c;
+}
+
+.wc-emed-test-result span {
+	display: block;
+	font-weight: 400;
+}
+
+.wc-emed-steps {
+	max-width: 60em;
+	line-height: 1.7;
+}
+
+.wc-emed-fields-table {
+	max-width: 60em;
+	margin-bottom: 20px;
+}
+
+.wc-emed-variation-fields {
+	clear: both;
+	padding-top: 8px;
+	border-top: 1px solid #e0e0e0;
+	margin-top: 8px;
+}
